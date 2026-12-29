@@ -138,7 +138,7 @@ attendance = item("Attendance and Engagement &mdash; 25%",
   '<p>See the Policies page for the attendance policy (free absences and how late submissions are handled).</p>')
 
 rrj = item("Reading and Reflection Journal (RRJ) &mdash; 20%",
-  '<p>A mix of in-class and at-home short written responses to a prompt about the readings. They will frame your thinking about the readings and help prepare you for in-class discussion or reflect on your learning. Unless you have an accommodation, these journals will be handwritten. There will be 35 entries in total. Journals will be collected every few weeks to check for completion. To be considered complete, each entry must be a minimum of 6 sentences long and must address the prompt. RRJs missed due to absence can be made up upon return to class.</p>'
+  '<p>A mix of in-class and at-home short written responses to a prompt about the readings. They will frame your thinking about the readings and help prepare you for in-class discussion or reflect on your learning. Unless you have an accommodation, these journals will be handwritten. There will be 33 entries in total. Journals will be collected every few weeks to check for completion. To be considered complete, each entry must be a minimum of 6 sentences long and must address the prompt. RRJs missed due to absence can be made up upon return to class.</p>'
   '<p><strong>Mid-semester check (10%):</strong></p>'
   '<ul>'
   '<li>10% is graded for <strong>completion</strong>: you can skip 1 RRJ of your choice without penalty.</li>'
