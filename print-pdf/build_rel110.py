@@ -133,24 +133,27 @@ pages.append(f"""
 """)
 
 # ---------------- GRADED ELEMENTS ----------------
-attendance = item("Attendance and Engagement &mdash; 20%",
-  '<p>Every version of this course is unique to the combination of students that comprise it. Your presence is an essential part of the learning experience for yourself and all of us in the room with you. This course requires you to come prepared to share your questions, struggles, and ideas surrounding the readings and content we cover. Each student is expected to actively participate in all activities and discussions. There are several ways to demonstrate engagement including small group discussions, taking notes, large group discussions, polls. See <a href="#rubrics">Engagement Rubric</a>.</p>')
+attendance = item("Attendance and Engagement &mdash; 25%",
+  '<p>Every version of this course is unique to the combination of students that comprise it. Your presence is an essential part of the learning experience for yourself and all of us in the room with you. This course requires you to come prepared to share your questions, struggles, and ideas surrounding the readings and content we cover. Each student is expected to actively participate in all activities and discussions. There are several ways to demonstrate engagement including small group discussions, taking notes, large group discussions, polls. See <a href="#rubrics">Engagement Rubric</a>.</p>'
+  '<p>See the Policies page for the attendance policy (free absences and how late submissions are handled).</p>')
 
-rrj = item("Reading and Reflection Journal (RRJ) &mdash; 25%",
-  '<p>A mix of in-class and at-home short written responses to a prompt about the readings. They will frame your thinking about the readings and help prepare you for in-class discussion or reflect on your learning. Unless you have an accommodation, these journals will be handwritten. There will be 27 entries in total.</p>'
+rrj = item("Reading and Reflection Journal (RRJ) &mdash; 20%",
+  '<p>A mix of in-class and at-home short written responses to a prompt about the readings. They will frame your thinking about the readings and help prepare you for in-class discussion or reflect on your learning. Unless you have an accommodation, these journals will be handwritten. There will be 35 entries in total. Journals will be collected every few weeks to check for completion. To be considered complete, each entry must be a minimum of 6 sentences long and must address the prompt. RRJs missed due to absence can be made up upon return to class.</p>'
+  '<p><strong>Mid-semester check (10%):</strong></p>'
   '<ul>'
-  '<li>10% of your grade for this is simply completing all of the RRJs. RRJs will be collected every few days to check for completion. To be considered complete, each entry must be a minimum of 6 sentences long and must address the prompt. RRJs missed due to an excused absence can be made up within 1 week of return to class. RRJs due to unexcused absences may not be made up.</li>'
-  '<li>15% of your grade will be based on 3 grading periods. In each grading period, you will select a certain number of your strongest entries along with any required entries (indicated by a * in the RRJ column of the <a href="#schedule">Class Schedule</a>) to be graded for quality. See the <a href="#rrj-rubric">grading rubric</a> for an idea of how these entries will be graded.</li>'
+  '<li>10% is graded for <strong>completion</strong>: you can skip 1 RRJ of your choice without penalty.</li>'
+  '</ul>'
+  '<p><strong>Final submission (10%):</strong></p>'
+  '<ul>'
+  '<li>5% is graded for <strong>completion</strong>: you can skip 1 RRJ of your choice without penalty.</li>'
+  '<li>5% is graded for <strong>quality</strong> &mdash; select your strongest entry from the remaining RRJs. See the <a href="#rrj-rubric">RRJ grading rubric</a>.</li>'
   '</ul>')
 
-quizzes = item("Quizzes &mdash; 30%",
-  '<p>There will be 3 quizzes in this class (each quiz is worth 10%) with dates listed on the <a href="#schedule">syllabus schedule</a>. They will be a combination of multiple choice, short answer, and textual/image analysis. After the first quiz, all subsequent quizzes will be cumulative, but with a greater emphasis on the material taught since the previous quiz. Since we will be learning a lot of new terms in multiple global languages, a single 3x5-inch handwritten note card may be used during each quiz.</p>')
+quizzes = item("Quizzes &mdash; 40%",
+  '<p>There will be 4 quizzes in this class (each quiz is worth 10%), each covering one unit of material: Buddhism, Islam, Indigenous Religions, and Nationalism and Pluralism. See the <a href="#schedule">syllabus schedule</a> for dates. Each quiz will be a combination of multiple choice, short answer, and textual/image analysis covering that unit&rsquo;s material. Since we will be learning a lot of new terms in multiple global languages, a single 3x5-inch handwritten note card may be used during each quiz.</p>')
 
-pilgrimage_short = item("Religious Pilgrimage Group Project &mdash; 15%",
-  '<p>See assignment details and grading rubric on the <a href="#pilgrimage">Projects pages</a>.</p>')
-
-interfaith_short = item("Interfaith Dialogue Simulation &mdash; 10%",
-  '<p>See assignment details and grading rubric on the <a href="#interfaith">Projects pages</a>.</p>')
+final_exam = item("Final Exam &mdash; 15%",
+  '<p>The final exam will be held on <mark>Thursday, April 29, 12:00&ndash;1:30 PM</mark> (location to be confirmed). It will be cumulative across all four units, with a greater emphasis on material covered since the last quiz. A single 3x5-inch handwritten note card may be used during the exam. The exam will be a combination of multiple choice, short answer, and textual/image analysis.</p>')
 
 pages.append(f"""
 <div class="page">
@@ -161,11 +164,10 @@ pages.append(f"""
     <table class="weights">
       <thead><tr><th>Component</th><th class="num">Weight</th></tr></thead>
       <tbody>
-        <tr><td>Attendance and Engagement</td><td class="num">20%</td></tr>
-        <tr><td>Reading and Reflection Journal (RRJ)</td><td class="num">25%</td></tr>
-        <tr><td>Quizzes (3, 10% each)</td><td class="num">30%</td></tr>
-        <tr><td>Religious Pilgrimage Group Project</td><td class="num">15%</td></tr>
-        <tr><td>Interfaith Dialogue Simulation</td><td class="num">10%</td></tr>
+        <tr><td>Attendance and Engagement</td><td class="num">25%</td></tr>
+        <tr><td>Reading and Reflection Journal (RRJ)</td><td class="num">20%</td></tr>
+        <tr><td>Quizzes (4, 10% each)</td><td class="num">40%</td></tr>
+        <tr><td>Final Exam</td><td class="num">15%</td></tr>
       </tbody>
     </table>
     <h4 class="block-title" style="margin-top:0.15in;">Element Descriptions</h4>
@@ -180,8 +182,7 @@ pages.append(f"""
   {RUNHEAD}
   <div class="pad" style="margin-top:0.32in;">
     {quizzes}
-    {pilgrimage_short}
-    {interfaith_short}
+    {final_exam}
   </div>
 </div>
 """)
@@ -201,7 +202,7 @@ def sched_page(title, rows_slice, first=False):
 """
 
 # Row chunks tuned by height-measurement pass (see verify step below).
-SCHED_CHUNKS = [(0, 15), (15, 30), (30, 43)]
+SCHED_CHUNKS = [(0, 15), (15, 30), (30, 44)]
 
 first = True
 for start, end in SCHED_CHUNKS:
@@ -209,78 +210,14 @@ for start, end in SCHED_CHUNKS:
     pages.append(sched_page(title, sched_rows[start:end], first=first))
     first = False
 
-# ---------------- PROJECTS: PILGRIMAGE ----------------
-pages.append(f"""
-<div class="page">
-  {RUNHEAD}
-  <div class="pad" style="margin-top:0.28in;">
-    <div class="sec-title" id="pilgrimage" style="font-size:20px;">Religious Pilgrimage Group Project</div>
-    <div class="prose" style="font-size:10.6px; line-height:1.48;">
-      <p><strong>Objective:</strong> We will imagine and design an on-the-ground religious travel experience, gaining practical planning experience and learning about sacred sites in the religious traditions we are studying. In groups of four, you will create a narrative about a set of four religiously significant sites in either Buddhism, Islam, or an indigenous religious tradition.</p>
-      <p><strong>Overview:</strong> In a Powerpoint presentation, you will imagine and design an original pilgrimage using real religious sites. Your target audience is believers/practitioners of the relevant religious tradition. It cannot be an established pilgrimage such as the sites that are part of the Hajj pilgrimage, but you may include up to one site that is also part of the Hajj pilgrimage or other pre-existing pilgrimages. Each group member will be responsible for researching and presenting on one of the four sites.</p>
-      <p><strong>Format (12&ndash;15 minute Powerpoint presentation):</strong></p>
-      <ol>
-        <li>Each student will present 2&ndash;3 minutes on their individual site, researching at least 2 academic sources and 2 popular media sources, cited Chicago-style in a &ldquo;Bibliography&rdquo; slide. Guiding questions: physical description of the site; historical background (origins, key figures, ownership, visitors, controversies); beliefs and practices related to the site.</li>
-        <li>A 3&ndash;4 minute group narrative addressing: what connects these sites; how they fit together; shared practices, beliefs, histories, cultures, and challenges; what travelers can expect to gain from this pilgrimage.</li>
-        <li>Slides must also include: a labeled map of all sites; a transportation plan and recommended visiting order; a full trip budget; an itinerary (days per site, travel time to/from Greenville); a guide to proper religious observance/dress; local customs and manners; recommended foods tied to the culture(s).</li>
-      </ol>
-    </div>
-    <h4 class="block-title" style="font-size:13px; margin-top:0.12in;" id="pilgrimage-rubric">Grading Rubric &mdash; worth 15% of your overall course grade</h4>
-    <div class="prose" style="font-size:10.6px; line-height:1.48;">
-      <ul>
-        <li><strong>Individual site, slides and presentation (7.5%)</strong> &mdash; Demonstrates strong research preparation and effectively addresses several of the guiding questions. Clearly organized slides that are presented well. Stayed within the recommended time limits (not more than 1 minute over or 30 seconds under).</li>
-        <li><strong>Group narrative slides and presentation (5%)</strong> &mdash; Demonstrates strong research preparation and effectively addresses all of the guiding questions and checklist items above. Clearly organized, well presented, within recommended time limits.</li>
-        <li><strong>Peer Evaluation (2.5%)</strong></li>
-      </ul>
-      <p><strong>A note about group work:</strong> Effectively working in groups is one of the most essential skills you will need to be successful in the world, regardless of your chosen profession or path. How you divide the shared aspects of this project is up to your group; regular communication is key. Group members will evaluate each other, and any egregious labor gap identified may affect the project grade of the non/low-contributing group member(s).</p>
-    </div>
-  </div>
-</div>
-""")
-
-# ---------------- PROJECTS: INTERFAITH ----------------
-pages.append(f"""
-<div class="page">
-  {RUNHEAD}
-  <div class="pad" style="margin-top:0.28in;">
-    <div class="sec-title" id="interfaith" style="font-size:20px;">Interfaith Dialogue Simulation</div>
-    <div class="prose" style="font-size:10.6px; line-height:1.48;">
-      <p><strong>Objective:</strong> To engage in an in-class insightful and appreciative dialogue simulating representatives from different faith traditions on various topics. To (temporarily) inhabit other worldviews and to practice developing and asking illuminating questions about people&rsquo;s faith.</p>
-      <p><strong>Format:</strong> These dialogues take place across two class sessions (see the <a href="#schedule">Weekly Schedule</a>). You must attend both days, even the day you are not scheduled to present. Each group has three pairs of students, each representing Islam, Buddhism, or a chosen Indigenous tradition. Each group is assigned one discussion topic.</p>
-      <p><strong>Flow (15 minutes per group):</strong> Opening Statements (6 min total &mdash; one student per pair gives a 2-minute statement); Dialogue (9 min total &mdash; remaining students ask and answer questions); a take-home reflective writing assignment (RRJ #26 or #27) follows.</p>
-      <p><strong>Preparation:</strong> Research your assigned faith tradition&rsquo;s perspective using reliable academic sources; prepare a concise opening statement; develop 2 thoughtful questions for the other faith representatives; a notecard may be used for reference but should not be read from directly.</p>
-    </div>
-    <h4 class="block-title" style="font-size:13px; margin-top:0.1in;" id="interfaith-rubric">Grading Rubric &mdash; worth 10% of your overall course grade</h4>
-    <div class="prose" style="font-size:10.6px; line-height:1.46;">
-      <ul>
-        <li>Quality/clarity of opening statement; relevance/insight of questions; thoughtfulness of responses (5%)</li>
-        <li>Natural/responsive delivery style (3%)</li>
-        <li>Respectful engagement in dialogue (2%)</li>
-      </ul>
-      <p><strong>Important:</strong> This is not a debate to prove one faith superior to others. Focus on understanding and respectfully representing your assigned tradition; engage in dialogue to deepen mutual understanding.</p>
-    </div>
-    <h4 class="block-title" style="font-size:13px; margin-top:0.08in;">Interfaith Dialogue Topics</h4>
-    <ol class="prose" style="font-size:10.2px; line-height:1.4;">
-      <li><strong>Concept of the Divine</strong> &mdash; nature of the divine/ultimate reality, and how it shapes believers&rsquo; relationship to it.</li>
-      <li><strong>Human Nature and Purpose</strong> &mdash; is humanity inherently good, evil, or mixed; what is life&rsquo;s ultimate goal.</li>
-      <li><strong>Suffering and Liberation</strong> &mdash; why suffering exists; prescribed paths to overcome it.</li>
-      <li><strong>Ethics and Morality</strong> &mdash; key ethical principles guiding right and wrong.</li>
-      <li><strong>Rituals and Practices</strong> &mdash; role of ritual/ceremony in connecting to the divine and marking life transitions.</li>
-      <li><strong>Gender</strong> &mdash; conceptions of gender, its origin, and roles beyond the female-male binary.</li>
-    </ol>
-  </div>
-</div>
-""")
-
 # ---------------- POLICIES ----------------
 accessibility = item("Commitment to an Inclusive and Accessible Learning Environment",
   '<p>In the spirit of Universal Design for Learning, I will strive to provide an environment that is equitable and conducive to achievement and learning for all students. I recognize and value the many perspectives students bring to the classroom. Many factors&mdash;social identities, visible and invisible disabilities, family circumstances, physical location, mental health, access to the internet&mdash;all influence the experiences that every individual can have in this course. I am committed to building an environment to support your learning. I ask that we all be respectful of diverse opinions and of all class members, regardless of personal attribute, and that we all use inclusive language in written and oral work. I encourage persons with Student Office for Accessibility Resources (SOAR) accommodations or other needs that may impact your performance to meet with me promptly to make a plan for the semester.</p>')
 
-absences = item("Policies on Excused Absences and Late Submissions",
-  '<p>Excused absences include a documented illness or quarantine, personal reason or life event that has been documented by the Office of the Associate Academic Dean, participation in an official university event (varsity athletics, academic conferences, etc), or a religious observance. In order for an absence to be excused for a predetermined event (sports competition, religious holiday, etc), you must have provided a minimum of 48-hours notice. Additionally, any assignments due on the date of the excused absence must be turned in on time and are subject to the same late submission policy.</p>'
-  '<p>Students with more than 2 unexcused absences cannot earn higher than a B in the class. More than 3 unexcused absences, no higher than a C. More than 4 unexcused absences, no higher than a D.</p>'
-  '<p>Per university policy in the Furman Catalog, first year students missing more than 6 classes and all other students missing more than 9 classes whether excused or unexcused will be dropped from the class with a grade of an F.</p>'
-  '<p>Late submissions following excused absences must be submitted by the new due date agreed upon by the student and Dr. Montrose. Otherwise late submissions of assignments may be accepted for partial credit depending on the circumstances. If you are struggling to submit something on time, it is always better to reach out to Dr. Montrose to request an extension ahead of the deadline, rather than after the deadline to maximize your chances of leniency!</p>')
+absences = item("Policies on Absences and Late Submissions",
+  '<p>Students are allowed <strong>4 free absences</strong> (roughly 10% of the total number of classes) regardless of the reason. I do not need you to email me or provide an explanation for these absences. These include absences due to illnesses, personal loss, athletics, religious observances, or any other reason. After 4 absences, your attendance and participation grade will be negatively impacted.</p>'
+  '<p>Late submissions following absences must be submitted on the day of return to class. Otherwise late submissions of assignments may be accepted for partial credit depending on the circumstances.</p>'
+  '<p>Meeting deadlines is part of what this course is teaching: staying on schedule and managing your time across multiple due dates are skills that matter well beyond this class, and I want you to build those habits here. If a deadline is coming and something has gotten in the way, reach out to me before it passes &mdash; a short email is often enough to work out a brief extension. Assignments submitted late without any communication beforehand may receive reduced feedback and a grade deduction, but my goal is always to help you finish the work well, not to penalize you for asking.</p>')
 
 pronoun = item("Name/Pronoun Use",
   '<p>I am committed to an environment that affirms people of all gender expressions and gender identities. I will gladly honor the name or gender pronouns that are correct for you. I will never require you to disclose this information, as I view it as your choice to share if and when you desire. If you choose to share this information, please advise me early in the semester so that I may make appropriate changes to my records.</p>')
@@ -342,7 +279,7 @@ pages.append(f"""
   {RUNHEAD}
   <div class="pad" style="margin-top:0.2in;">
     <div class="sec-title" id="rubrics" style="font-size:22px;">Engagement &amp; RRJ Rubrics</div>
-    <div class="sec-kicker" style="margin-bottom:0.1in;">General rubrics that apply across the semester. The Pilgrimage Project and Interfaith Dialogue Simulation have their own rubrics on the Projects pages.</div>
+    <div class="sec-kicker" style="margin-bottom:0.1in;">General rubrics that apply across the semester.</div>
     <h4 class="block-title" style="margin-bottom:0.06in;">Engagement Rubric</h4>
     <p class="prose" style="font-size:10.5px; margin:0 0 0.08in;">Each class, your engagement will be assessed using the following scale:</p>
     <div class="cols3" style="font-size:10px;">
