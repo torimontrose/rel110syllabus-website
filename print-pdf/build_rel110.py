@@ -202,7 +202,7 @@ def sched_page(title, rows_slice, first=False):
 """
 
 # Row chunks tuned by height-measurement pass (see verify step below).
-SCHED_CHUNKS = [(0, 15), (15, 30), (30, 44)]
+SCHED_CHUNKS = [(0, 15), (15, 30), (30, 45)]
 
 first = True
 for start, end in SCHED_CHUNKS:
