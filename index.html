@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REL 110: Religions of the World — Course Syllabus</title>
+<meta name="description" content="Syllabus for REL 110: Religions of the World, Spring 2027.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- Decorative background motifs — a world-grid globe and a compass rose,
+     rendered as restrained line art. Purely visual, hidden from assistive tech. -->
+<div class="mandala-decor" aria-hidden="true">
+  <svg class="m1" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="0.6">
+    <circle cx="100" cy="100" r="88"/>
+    <circle cx="100" cy="100" r="80"/>
+    <ellipse cx="100" cy="100" rx="30" ry="80"/>
+    <ellipse cx="100" cy="100" rx="55" ry="80"/>
+    <path d="M20 100 Q100 70 180 100"/>
+    <path d="M20 100 Q100 130 180 100"/>
+    <path d="M32 60 Q100 42 168 60"/>
+    <path d="M32 140 Q100 158 168 140"/>
+    <circle cx="100" cy="100" r="2.5" fill="currentColor"/>
+  </svg>
+  <svg class="m2" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="0.5">
+    <circle cx="100" cy="100" r="92"/>
+    <circle cx="100" cy="100" r="70"/>
+    <circle cx="100" cy="100" r="50"/>
+    <circle cx="100" cy="100" r="32"/>
+    <circle cx="100" cy="100" r="16"/>
+    <g>
+      <path d="M100 8 L100 32 M100 168 L100 192 M8 100 L32 100 M168 100 L192 100"/>
+      <path d="M35 35 L50 50 M150 150 L165 165 M165 35 L150 50 M35 165 L50 150"/>
+    </g>
+  </svg>
+</div>
+
+<header class="site-header">
+  <span class="site-header__eyebrow">Furman University</span>
+  <h1>REL 110: Religions of the World</h1>
+
+  <button type="button" id="whats-next-btn" class="whats-next-btn" aria-label="What&rsquo;s next? Jump to this week on the schedule">
+    <svg viewBox="0 0 130 152" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <linearGradient id="globe-grad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#e0b954"/>
+          <stop offset="100%" stop-color="#57a89a"/>
+        </linearGradient>
+      </defs>
+      <g transform="translate(65,62)">
+        <circle r="42" fill="url(#globe-grad)" stroke="#1c333d" stroke-width="2"/>
+        <ellipse cx="0" cy="0" rx="17" ry="42" fill="none" stroke="#1c333d" stroke-width="1.4" opacity="0.65"/>
+        <ellipse cx="0" cy="0" rx="42" ry="17" fill="none" stroke="#1c333d" stroke-width="1.4" opacity="0.65"/>
+        <path d="M-42,-15 Q0,-29 42,-15" fill="none" stroke="#1c333d" stroke-width="1.2" opacity="0.55"/>
+        <path d="M-42,15 Q0,29 42,15" fill="none" stroke="#1c333d" stroke-width="1.2" opacity="0.55"/>
+      </g>
+      <text x="65" y="130" text-anchor="middle" font-family="var(--font-display), serif" font-size="14" font-weight="600" fill="var(--ink)">What&rsquo;s next?</text>
+    </svg>
+  </button>
+
+  <p class="subtitle">Sites, practices, and beliefs of Buddhism, Islam, and Indigenous religions &mdash; and the global rise of religious nationalism.</p>
+
+  <svg class="ring-divider" viewBox="0 0 100 100" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.4">
+    <circle cx="50" cy="50" r="12"/>
+    <circle cx="50" cy="50" r="22"/>
+    <circle cx="50" cy="50" r="32"/>
+    <path d="M50 18 L50 82 M18 50 L82 50"/>
+  </svg>
+</header>
+
+<!-- Tab navigation: WAI-ARIA tabs pattern. Arrow keys / Home / End move focus. -->
+<nav class="tabs-nav" role="tablist" aria-label="Syllabus sections">
+  <button type="button" role="tab" id="tab-info" aria-controls="panel-info" aria-selected="true" data-hash="info" tabindex="0" class="tab-btn">Course Info</button>
+  <button type="button" role="tab" id="tab-description" aria-controls="panel-description" aria-selected="false" data-hash="description" tabindex="-1" class="tab-btn">Description &amp; Objectives</button>
+  <button type="button" role="tab" id="tab-graded" aria-controls="panel-graded" aria-selected="false" data-hash="graded" tabindex="-1" class="tab-btn">Graded Elements</button>
+  <button type="button" role="tab" id="tab-policies" aria-controls="panel-policies" aria-selected="false" data-hash="policies" tabindex="-1" class="tab-btn">Policies</button>
+  <button type="button" role="tab" id="tab-schedule" aria-controls="panel-schedule" aria-selected="false" data-hash="schedule" tabindex="-1" class="tab-btn">Weekly Schedule</button>
+  <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" data-hash="projects" tabindex="-1" class="tab-btn">Projects</button>
+  <button type="button" role="tab" id="tab-rubrics" aria-controls="panel-rubrics" aria-selected="false" data-hash="rubrics" tabindex="-1" class="tab-btn">Rubrics</button>
+</nav>
+
+<main id="main-content">
+
+  <!-- ============================= TAB 1: COURSE INFO ============================= -->
+  <section id="panel-info" class="tab-panel" role="tabpanel" aria-labelledby="tab-info" tabindex="0">
+    <h2>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/></svg>
+      Course Information &amp; Contact
+    </h2>
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Course</h3>
+        <dl>
+          <dt>Course</dt>
+          <dd>REL 110: Religions of the World</dd>
+          <dt>Term</dt>
+          <dd>Spring 2027</dd>
+          <dt>Meets</dt>
+          <dd>Mon / Wed / Fri, 1:30&ndash;2:20 PM</dd>
+          <dt>Location</dt>
+          <dd><mark>TBD &mdash; room to be confirmed</mark></dd>
+        </dl>
+      </div>
+
+      <div class="info-card">
+        <h3>Instructor</h3>
+        <dl>
+          <dt>Name</dt>
+          <dd>Dr. Tori Montrose</dd>
+          <dt>Email</dt>
+          <dd><a href="mailto:victoria.montrose@furman.edu">victoria.montrose@furman.edu</a></dd>
+          <dt>Office</dt>
+          <dd>Furman Hall 206J</dd>
+          <dt>Office Hours</dt>
+          <dd>Tue / Thu, 1:00&ndash;2:00 PM, or by appointment: <a href="https://outlook.office.com/book/DrToriMontrosesBookingPage@bookings.furman.edu/">book a time</a></dd>
+        </dl>
+      </div>
+
+      <div class="info-card">
+        <h3>Response Time</h3>
+        <p>I try to respond to emails within 48 hours, Monday&ndash;Friday. If a matter is urgent or I haven&rsquo;t responded within 2 business days, please don&rsquo;t hesitate to send a follow-up email or book an appointment using the link in the Office Hours box.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TAB 2: DESCRIPTION & OBJECTIVES ===================== -->
+  <section id="panel-description" class="tab-panel" role="tabpanel" aria-labelledby="tab-description" tabindex="0" hidden>
+    <h2>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16M4 12h16M4 19h10"/></svg>
+      Course Description &amp; Learning Outcomes
+    </h2>
+
+    <h3>Course Description</h3>
+    <p>In this course, we will explore and examine several of the world&rsquo;s religious traditions. Drawing from the disciplines of history, anthropology, philosophy, sociology, and ritual studies, we will learn some of the major sites, practices, figures, and beliefs of Buddhism, Islam, and Indigenous religions. We also explore the global rise of religious nationalism in the contemporary period.</p>
+
+    <h3>Commitment to an Inclusive and Accessible Learning Environment</h3>
+    <p>In the spirit of Universal Design for Learning, I will strive to provide an environment that is equitable and conducive to achievement and learning for all students. I recognize and value the many perspectives students bring to the classroom. Many factors&mdash;social identities, visible and invisible disabilities, family circumstances, physical location, mental health, access to the internet&mdash;all influence the experiences that every individual can have in this course. I am committed to building an environment to support your learning. I ask that we all be respectful of diverse opinions and of all class members, regardless of personal attribute, and that we all use inclusive language in written and oral work. I encourage persons with Student Office for Accessibility Resources (SOAR) accommodations or other needs that may impact your performance to meet with me promptly to make a plan for the semester.</p>
+
+    <h3>Course Texts</h3>
+    <p>There are 2 required textbooks for this course: Ahmad Rashin Salim, <em>Islam Explained</em> and C. Pierce Salguero, <em>Buddhish</em>. All other readings and films will be made available on the course Moodle site on the assigned week.</p>
+
+    <h3>Learning Outcomes</h3>
+    <ul class="obj-list">
+      <li>We will be able to explain foundational aspects of some of the world&rsquo;s religious traditions and discuss the diversity across and within these communities, expressions, and beliefs.</li>
+      <li>We will cultivate and deepen our curiosity using tools from a variety of disciplines used by religious studies scholars to analyze, summarize, and compare religious groups, texts, practices, sites, and objects.</li>
+      <li>We will be able to demonstrate changes to religious traditions over time, based on the understanding that elements of religion are &ldquo;embedded in all dimensions of culture&rdquo; and that neither religion nor culture are fixed, unchanging entities. (Drawing inspiration here from Harvard University Divinity School&rsquo;s &ldquo;Religion and Public Life&rdquo; project)</li>
+      <li>We will expand our ability to empathize and dialogue with people from backgrounds and with beliefs different from our own.</li>
+      <li>We will engage in critical self-reflection on our understanding and perception of religion and &rdquo;world religions&rdquo; as concepts and identify changes to that understanding over time.</li>
+    </ul>
+  </section>
+
+  <!-- ===================== TAB 3: GRADED ELEMENTS ===================== -->
+  <section id="panel-graded" class="tab-panel" role="tabpanel" aria-labelledby="tab-graded" tabindex="0" hidden>
+    <h2>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19V5m5 14V9m5 10V3m5 16v-6"/></svg>
+      Graded Elements
+    </h2>
+    <p class="lede">How your final grade is calculated, and what each element involves. The Moodle Gradebook is never an accurate snapshot of your grade in this course &mdash; email me, visit office hours, or make an appointment to ask about your grade.</p>
+
+    <h3>Grade Breakdown</h3>
+    <div class="table-scroll">
+      <table>
+        <caption>Weighting of graded components toward your final course grade</caption>
+        <thead>
+          <tr><th scope="col">Component</th><th scope="col" class="num">Weight</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Attendance and Engagement</td><td class="num">20%</td></tr>
+          <tr><td>Reading and Reflection Journal (RRJ)</td><td class="num">25%</td></tr>
+          <tr><td>Quizzes (3, 10% each)</td><td class="num">30%</td></tr>
+          <tr><td>Religious Pilgrimage Group Project</td><td class="num">15%</td></tr>
+          <tr><td>Interfaith Dialogue Simulation</td><td class="num">10%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Element Descriptions</h3>
+
+    <div class="policy-block">
+      <h3>Attendance and Engagement &mdash; 20%</h3>
+      <p>Every version of this course is unique to the combination of students that comprise it. For this reason, your presence is an essential part of the learning experience for yourself and all of us in the room with you. This course requires you to come prepared to share your questions, struggles, and ideas surrounding the readings and content we cover. Each student is expected to actively participate in all activities and discussions. There are several ways to demonstrate engagement including small group discussions, taking notes, large group discussions, polls. See <a href="#rubrics">Engagement Rubric</a>.</p>
+    </div>
+
+    <div class="policy-block accent-maroon">
+      <h3>Reading and Reflection Journal (RRJ) &mdash; 25%</h3>
+      <p>A mix of in-class and at-home short written responses to a prompt about the readings. They will frame your thinking about the readings and to help prepare you for in-class discussion or reflect on your learning. Unless you have an accommodation, these journals will be handwritten. There will be 27 entries in total.</p>
+      <ul>
+        <li>10% of your grade for this is simply completing all of the RRJs. RRJs will be collected every few days to check for completion. To be considered complete, each entry must be a minimum of 6 sentences long and must address the prompt. RRJs missed due to an excused absence can be made up within 1 week of return to class. RRJs due to unexcused absences may not be made up.</li>
+        <li>15% of your grade will be based on 3 grading periods. In each grading period, you will select a certain number of your strongest entries along with any required entries (indicated by a * in the RRJ column of the <a href="#schedule">Class Schedule</a>) to be graded for quality. See the <a href="#rrj-rubric">grading rubric</a> for an idea of how these entries will be graded.</li>
+      </ul>
+    </div>
+
+    <div class="policy-block">
+      <h3>Quizzes &mdash; 30%</h3>
+      <p>There will be 3 quizzes in this class (each quiz is worth 10%) with dates listed on the <a href="#schedule">syllabus schedule</a>. They will be a combination of multiple choice, short answer, and textual/image analysis. After the first quiz, all subsequent quizzes will be cumulative, but with a greater emphasis on the material taught since the previous quiz. Since we will be learning a lot of new terms in multiple global languages, a single 3x5-inch handwritten note card may be used during each quiz.</p>
+    </div>
+
+    <div class="policy-block accent-maroon">
+      <h3>Religious Pilgrimage Group Project &mdash; 15%</h3>
+      <p>See assignment details on the <a href="#projects">Projects tab</a>.</p>
+    </div>
+
+    <div class="policy-block">
+      <h3>Interfaith Dialogue Simulation &mdash; 10%</h3>
+      <p>See assignment details on the <a href="#projects">Projects tab</a>.</p>
+    </div>
+  </section>
+
+  <!-- ============================= TAB 4: POLICIES ============================= -->
+  <section id="panel-policies" class="tab-panel" role="tabpanel" aria-labelledby="tab-policies" tabindex="0" hidden>
+    <h2>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/></svg>
+      Course Policies
+    </h2>
+    <p class="lede">Please read these carefully &mdash; they explain how the class runs day to day.</p>
+
+    <div class="policy-block accent-maroon">
+      <h3>Policies on Excused Absences and Late Submissions</h3>
+      <p>Excused absences include a documented illness or quarantine, personal reason or life event that has been documented by the Office of the Associate Academic Dean, participation in an official university event (varsity athletics, academic conferences, etc), or a religious observance. In order for an absence to be excused for a predetermined event (sports competition, religious holiday, etc), you must have provided a minimum of 48-hours notice. Additionally, any assignments due on the date of the excused absence must be turned in on time and are subject to the same late submission policy.</p>
+      <p>Students with more than 2 unexcused absences cannot earn higher than a B in the class.</p>
+      <p>Students with more than 3 unexcused absences cannot earn higher than a C in the class.</p>
+      <p>Students with more than 4 unexcused absences cannot earn higher than a D in the class.</p>
+      <p>Per university policy in the Furman Catalog, first year students missing more than 6 classes and all other students missing more than 9 classes whether excused or unexcused will be dropped from the class with a grade of an F.</p>
+      <p>Late submissions following excused absences must be submitted by the new due date agreed upon by the student and Dr. Montrose. Otherwise late submissions of assignments may be accepted for partial credit depending on the circumstances.</p>
+      <p>If you are struggling to submit something on time, it is always better to reach out to Dr. Montrose to request an extension ahead of the deadline, rather than after the deadline to maximize your chances of leniency!</p>
+    </div>
+
+    <div class="policy-block">
+      <h3>Statement on Academic Integrity</h3>
+      <p>Per <a href="https://policies.furman.edu//view.php?policy=584">Section 121.5 of Furman&rsquo;s University Policy</a>, &ldquo;All forms of academic misconduct including cheating, plagiarism, misrepresentation, and unacceptable collaboration are violations of Furman&rsquo;s academic integrity standard. Examples and explanations may be found elsewhere in official university documents (e.g., The Student Handbook and the academic integrity portion of the Furman University website).&rdquo;</p>
+      <p>Please note: Students who are suspected of submitting writing produced in any part by an AI system will be subjected to review by the Academic Discipline Committee. For more information on Generative Artificial Intelligence use in this class, see the &ldquo;Generative Artificial Intelligence (GAI)&rdquo; policy below.</p>
+      <p>It is always better to get a zero on an assignment rather than submitting something that violates the university&rsquo;s academic integrity policy which usually results in far worse consequences.</p>
+    </div>
+
+    <div class="policy-block accent-maroon">
+      <h3>Course Activity Recordings</h3>
+      <p>Furman University prohibits the recording of classes by students without obtaining prior, written permission of the instructor, except in cases where Furman permits a qualified student with a documented disability to record classes as a reasonable accommodation. Students are advised of this policy in the Student Handbook. Under no circumstances should recorded classes be used in any way that denigrates and/or decontextualizes the instructor or any student whose class remarks are recorded. Unauthorized dissemination of any recorded classroom proceedings, including distribution for compensation, is strictly prohibited. The improper sharing of recorded material by students or others may constitute a violation of U.S. copyright law and is a violation of campus policy.</p>
+    </div>
+
+    <div class="policy-block">
+      <h3>Generative Artificial Intelligence (GAI)</h3>
+      <p>Certain assignments in this course will permit or even encourage the use of generative artificial intelligence (GAI) tools such as ChatGPT. GAI is a subset of AI that utilizes machine learning models to create new, original content, such as images, text, or music, based on patterns and structures learned from existing data. However, the default policy is that such use is disallowed unless otherwise stated and that any such use will involve specific and explicitly communicated guidelines. As is indicated in the University academic integrity policy, use of GAI must be appropriately acknowledged and cited as you would any other source. By submitting assignments in this class, you pledge to affirm that they are your own work and you attribute use of any tools and sources. Violations of this policy will be considered academic misconduct.</p>
+      <p>It is your responsibility to assess the validity and applicability of any GAI output that is submitted; you bear the final responsibility. You should be aware that all GAI tools have a tendency to make up incorrect facts and fake citations or confidently reassert factual errors, that code generation models have a tendency to produce inaccurate outputs, and that image generation models can occasionally come up with highly offensive products. You will be responsible for any inaccurate, biased, offensive, or otherwise unethical content you submit regardless of whether it originally comes from you or a GAI tool. Please also note that different classes at Furman may implement different GAI policies, and it is your responsibility to conform to expectations for each course.</p>
+    </div>
+
+    <div class="policy-block accent-maroon">
+      <h3>Name/Pronoun Use</h3>
+      <p>I am committed to an environment that affirms people of all gender expressions and gender identities. I will gladly honor the name or gender pronouns that are correct for you. I will never require you to disclose this information, as I view it as your choice to share if and when you desire. If you choose to share this information, please advise me early in the semester so that I may make appropriate changes to my records.</p>
+    </div>
+
+    <div class="policy-block">
+      <h3>Nondiscrimination Policy and Sexual Misconduct</h3>
+      <p>Furman University and its faculty are committed to supporting our students and seeking an environment that is free of bias, discrimination, and harassment. Furman does not unlawfully discriminate on the basis of race, color, national origin, sex, sexual orientation, gender identity, pregnancy, disability, age, religion, veteran status, or any other characteristic or status protected by applicable local, state, or federal law in admission, treatment, or access to, or employment in, its programs and activities.</p>
+      <p>If you have encountered any form of discrimination or harassment, including sexual misconduct (e.g. sexual assault, sexual harassment or gender-based harassment, sexual exploitation or intimidation, stalking, intimate partner violence), we encourage you to report this to the institution. If you wish to report such an incident of misconduct, you may contact Furman&rsquo;s Title IX Coordinator, Melissa Nichols (Trone Center, Suite 215; <a href="mailto:Melissa.nichols@furman.edu">Melissa.nichols@furman.edu</a>; 864.294.2221).</p>
+      <p>If you would like to speak with someone who can advise you but maintain complete confidentiality, you can talk with a counselor, a professional in the Student Health Center or someone in the Office of Spiritual Life. If you speak with a faculty member, understand that as a mandated reporter of the University, the faculty member MUST report to the University&rsquo;s Title IX Coordinator what you share to help ensure that your safety and welfare are being addressed, consistent with the requirements of the law. However, unless there is an ongoing safety risk to you or to the Furman community, you will determine whether the university initiates any formal process. You are entitled to supportive measures (such as a no contact order or academic accommodations) regardless of whether you decide to initiate a formal process.</p>
+      <p>Additional information about Furman&rsquo;s Sexual Misconduct Policy, how to report sexual misconduct and your rights can be found at the Furman Title IX webpage at <a href="https://www.furman.edu/titleix">www.furman.edu/titleix</a>. You do not have to go through the experience alone.</p>
+    </div>
+  </section>
+
+  <!-- ============================= TAB 5: WEEKLY SCHEDULE ============================= -->
+  <section id="panel-schedule" class="tab-panel" role="tabpanel" aria-labelledby="tab-schedule" tabindex="0" hidden>
+    <h2>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+      Weekly Schedule
+    </h2>
+    <p class="lede">Subject to change &mdash; announced updates will always take precedence over this page. This is a living document; the most accurate day-to-day source is the course Google Doc linked on Moodle.</p>
+
+    <div class="table-scroll">
+      <table class="schedule-table">
+        <caption>Class-by-class schedule</caption>
+        <colgroup>
+          <col class="col-num">
+          <col class="col-date">
+          <col class="col-topic">
+          <col class="col-preclass">
+          <col class="col-rrj">
+          <col class="col-notes">
+        </colgroup>
+        <thead>
+          <tr>
+            <th scope="col">#</th>
+            <th scope="col">Date</th>
+            <th scope="col">Topic</th>
+            <th scope="col">Pre-class Activity/Assignment</th>
+            <th scope="col">RRJ #</th>
+            <th scope="col">Campus Calendar/Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-date="2027-01-11"><td>1</td><td>Mon. 1/11</td><td>Introduction to the Course</td><td>Complete: Start of term Google Form.</td><td><mark>RRJ 1*</mark></td><td>Classes begin</td></tr>
+          <tr data-date="2027-01-13"><td>2</td><td>Wed. 1/13</td><td>Tools for Studying Religions</td><td><ul><li>Watch these short videos before class (~20 min.): &ldquo;The Academic Study of Religion Explained&rdquo;; &ldquo;Religious Practice Precedes Religious Belief?&rdquo;; &ldquo;What Does it Mean to Be Religious?&rdquo;; &ldquo;What is the Difference Between Theology and Religious Studies?&rdquo;</li><li>Read: &ldquo;Religion in Five Minutes&rdquo; PDF on Moodle</li></ul></td><td><mark>RRJ 2</mark></td><td></td></tr>
+          <tr data-date="2027-01-15"><td>3</td><td>Fri. 1/15</td><td>The Impact of Orientalism on the Study of Religion</td><td>Read, Iwamura, &ldquo;Introduction&rdquo;</td><td><mark>RRJ 3</mark></td><td></td></tr>
+          <tr class="noclass-row"><td>&mdash;</td><td>Mon. 1/18</td><td colspan="4">No class &mdash; MLK Jr. Day Holiday</td></tr>
+          <tr data-date="2027-01-20"><td>4</td><td>Wed. 1/20</td><td>Buddhism 1 &mdash; Cosmos and Karma</td><td><ul><li>Read: <em>Agganna Sutra</em>&mdash;&ldquo;How Our World Began&mdash;Knowledge of Our Origins&rdquo; PDF on Moodle <em>Focus on the origin story</em></li><li>Read Salguero &ldquo;Chapter 4: Karma&rdquo;</li></ul></td><td><mark>RRJ 4</mark></td><td></td></tr>
+          <tr data-date="2027-01-22"><td>5</td><td>Fri. 1/22</td><td>Buddhism 2 &mdash; Buddha&rsquo;s Life</td><td>Read Lopez, &ldquo;The Buddha,&rdquo; from <em>The Story of Buddhism</em> PDF on Moodle</td><td><mark>RRJ 5</mark></td><td></td></tr>
+          <tr data-date="2027-01-25"><td>6</td><td>Mon. 1/25</td><td>Buddhism 3 &mdash; Buddha&rsquo;s Teachings</td><td>Read Salguero &ldquo;Chapters 2, 3, 6&rdquo; from <em>Buddhish</em></td><td><mark>RRJ 6</mark></td><td>Last day to add/drop (Tue. 1/26)</td></tr>
+          <tr data-date="2027-01-27"><td>7</td><td>Wed. 1/27</td><td>Comparative Case Study: Hinduism</td><td><ul><li>Watch this 7-min video explainer of <em>The Bhagavad Gita</em> (&ldquo;The Bhagavad Gita &mdash; Krishna Speaks With Prince Arjuna&rdquo;, Hindu &mdash; Extra Mythology)</li><li>Read Chapter 2 of <em>The Bhagavad Gita</em> PDF on Moodle</li></ul></td><td><mark>RRJ 7</mark></td><td></td></tr>
+          <tr data-date="2027-01-29"><td>8</td><td>Fri. 1/29</td><td>Buddhism 4 &mdash; Mahayana Buddhism</td><td>Read Salguero, &ldquo;Chapter 7: Buddha,&rdquo; &ldquo;Chapter 9: Buddha-Nature,&rdquo; &ldquo;Chapter 10: Middle Way&rdquo; from <em>Buddhish</em></td><td><mark>RRJ 8</mark></td><td></td></tr>
+          <tr data-date="2027-02-01"><td>9</td><td>Mon. 2/1</td><td>Buddhism 5 &mdash; The Bodhisattva Path</td><td><ul><li>Read Salguero, &ldquo;Chapter 12: Bodhisattva&rdquo; and &ldquo;Chapter 13: Compassion&rdquo; from <em>Buddhish</em></li><li>Prepare to submit your RRJ for the first round of grading by starring your 2 strongest entries. These will be graded along with RRJ#1 using the <a href="#rrj-rubric">rubric</a>.</li></ul></td><td><mark>RRJ 9</mark></td><td></td></tr>
+          <tr data-date="2027-02-03"><td>10</td><td>Wed. 2/3</td><td>Buddhism 6 &mdash; Zen</td><td><ul><li>Read Salguero, &ldquo;Chapter 16: Zen&rdquo; from <em>Buddhish</em></li><li>Read Ikkyu, &ldquo;A Conversation with Skeletons&rdquo; PDF on Moodle</li></ul></td><td><mark>RRJ 10</mark></td><td></td></tr>
+          <tr data-date="2027-02-05"><td>11</td><td>Fri. 2/5</td><td>Quiz #1 Review</td><td><ul><li>Review all your notes, slides, readings. Bring your questions about the content to class for our review.</li><li>After class, prepare your 3x5&rdquo; note card with your own handwritten notes for use on quiz.</li></ul></td><td>&mdash;</td><td></td></tr>
+          <tr data-date="2027-02-08"><td>12</td><td>Mon. 2/8</td><td>Quiz #1</td><td>&mdash;</td><td>&mdash;</td><td></td></tr>
+          <tr data-date="2027-02-10"><td>13</td><td>Wed. 2/10</td><td>Islam 1 &mdash; Core Beliefs</td><td>Read Salim, Chapter 1 from <em>Islam Explained</em></td><td><mark>RRJ 11</mark></td><td></td></tr>
+          <tr data-date="2027-02-12"><td>14</td><td>Fri. 2/12</td><td>Islam 2 &mdash; The Life of the Prophet and the early Muslim Community</td><td>Read Salim, Chapter 3&ndash;4 from <em>Islam Explained</em></td><td><mark>RRJ 12</mark></td><td></td></tr>
+          <tr data-date="2027-02-15"><td>15</td><td>Mon. 2/15</td><td>Islam 3 &mdash; Qur&rsquo;an and Islamic Laws</td><td>Read Salim, Chapter 5&ndash;6 from <em>Islam Explained</em></td><td><mark>RRJ 13</mark></td><td></td></tr>
+          <tr data-date="2027-02-17"><td>16</td><td>Wed. 2/17</td><td>Islam 4 &mdash; The Five Pillars</td><td>Read Salim, Chapter 2 from <em>Islam Explained</em></td><td><mark>RRJ 14</mark></td><td></td></tr>
+          <tr data-date="2027-02-19"><td>17</td><td>Fri. 2/19</td><td>Islam 5 &mdash; Culture and Daily Life</td><td>Read Salim, Chapter 7 from <em>Islam Explained</em></td><td><mark>RRJ 15</mark></td><td></td></tr>
+          <tr data-date="2027-02-22"><td>18</td><td>Mon. 2/22</td><td>Islam 6 &mdash; Women and Islam</td><td>Read &ldquo;Women and Islam&rdquo; PDF on Moodle</td><td><mark>RRJ 16</mark></td><td></td></tr>
+          <tr data-date="2027-02-24"><td>19</td><td>Wed. 2/24</td><td>Comparative Case Study: Judaism/Christianity</td><td>Read Salim, Chapter 8 from <em>Islam Explained</em></td><td><mark>RRJ 17</mark></td><td></td></tr>
+          <tr data-date="2027-02-26"><td>20</td><td>Fri. 2/26</td><td>Quiz #2 Review</td><td><ul><li>Review all your notes, slides, readings. Bring your questions about the content to class for our review.</li><li>After class, prepare your 3x5&rdquo; note card with your own handwritten notes for use on quiz.</li></ul></td><td>&mdash;</td><td></td></tr>
+          <tr class="noclass-row"><td>&mdash;</td><td>Mon&ndash;Fri. 3/1&ndash;3/5</td><td colspan="4">No class &mdash; Spring Break</td></tr>
+          <tr data-date="2027-03-08"><td>21</td><td>Mon. 3/8</td><td>Quiz #2</td><td>&mdash;</td><td>&mdash;</td><td></td></tr>
+          <tr data-date="2027-03-10"><td>22</td><td>Wed. 3/10</td><td>Group Pilgrimage Project Prep Day</td><td>&mdash;</td><td>&mdash;</td><td></td></tr>
+          <tr data-date="2027-03-12"><td>23</td><td>Fri. 3/12</td><td>Religious Nationalism 1</td><td><ul><li>Watch: &ldquo;The &lsquo;ethnic cleansing&rsquo; of Myanmar&rsquo;s Rohingya Muslims, explained&rdquo;</li><li>Watch &ldquo;Myanmar&rsquo;s Hardline Buddhists&rdquo; video shared via emailed link.</li></ul></td><td><mark>RRJ 18</mark></td><td></td></tr>
+          <tr data-date="2027-03-15"><td>24</td><td>Mon. 3/15</td><td>Religious Nationalism 2</td><td>Watch &ldquo;Tolerance on Trial&rdquo; video shared via emailed link.</td><td><mark>RRJ 19</mark></td><td></td></tr>
+          <tr data-date="2027-03-17"><td>25</td><td>Wed. 3/17</td><td>Religious Nationalism 3</td><td>Read selections (pg. 41&ndash;61) from Kimball, &ldquo;Chapter Two: Absolute Truth Claims,&rdquo; from <em>When Religion Becomes Evil</em>.</td><td><mark>RRJ 20</mark></td><td></td></tr>
+          <tr data-date="2027-03-19"><td>26</td><td>Fri. 3/19</td><td>Indigenous Religions 1</td><td><ul><li>Watch: &ldquo;Intro to Indigenous Religions&rdquo;</li><li>Read: &ldquo;Seeing with a Native Eye&rdquo;</li></ul></td><td><mark>RRJ 21</mark></td><td></td></tr>
+          <tr data-date="2027-03-22"><td>27</td><td>Mon. 3/22</td><td>Indigenous Religions 2</td><td>Read selections from <em>Braiding Sweetgrass</em> PDF on Moodle.</td><td><mark>RRJ 22</mark></td><td></td></tr>
+          <tr data-date="2027-03-24"><td>28</td><td>Wed. 3/24</td><td>Indigenous Religions 3 &mdash; Guest Lecture, Dr. Helen Lee Turner</td><td>Read &ldquo;People of the Corn&rdquo; (PDF on Moodle)</td><td><mark>RRJ 23</mark></td><td>Last day to withdraw from a course (Fri. 3/26)</td></tr>
+          <tr class="noclass-row"><td>&mdash;</td><td>Fri&ndash;Mon. 3/26&ndash;3/29</td><td colspan="4"><mark>No class &mdash; Spring Recess (Good Friday/Easter Monday)</mark> &mdash; estimated from Furman&rsquo;s past calendars; not yet confirmed for 2027</td></tr>
+          <tr data-date="2027-03-31"><td>29</td><td>Wed. 3/31</td><td>Indigenous Religions 4 &mdash; Shinto</td><td><ul><li>Watch: &ldquo;What is Shinto? How Japanese Religion Influenced Pok&eacute;mon&rdquo;</li><li>Reading &ldquo;Records of the Customs and Lands of Izumo&rdquo;</li><li>Download Pokemon Go! on your phone</li></ul></td><td><mark>RRJ 24</mark></td><td></td></tr>
+          <tr data-date="2027-04-02"><td>30</td><td>Fri. 4/2</td><td>Quiz #3 Review</td><td><ul><li>Review all your notes, slides, readings. Bring your questions about the content to class for our review.</li><li>After class, prepare your 3x5&rdquo; note card with your own handwritten notes for use on quiz.</li></ul></td><td>&mdash;</td><td></td></tr>
+          <tr data-date="2027-04-05"><td>31</td><td>Mon. 4/5</td><td>Quiz #3</td><td>&mdash;</td><td>&mdash;</td><td></td></tr>
+          <tr data-date="2027-04-07"><td>32</td><td>Wed. 4/7</td><td>Pilgrimage Presentations (2 groups)</td><td>&mdash;</td><td>&mdash;</td><td></td></tr>
+          <tr data-date="2027-04-09"><td>33</td><td>Fri. 4/9</td><td>Pilgrimage Presentations (2 groups)</td><td>&mdash;</td><td>&mdash;</td><td></td></tr>
+          <tr data-date="2027-04-12"><td>34</td><td>Mon. 4/12</td><td>Pilgrimage Presentations (2 groups)</td><td>&mdash;</td><td>&mdash;</td><td></td></tr>
+          <tr class="noclass-row"><td>&mdash;</td><td>Wed. 4/14</td><td colspan="4">No class &mdash; Complete RRJ 25 about going on another team&rsquo;s pilgrimage + prep for the Interfaith Dialogue Simulation (<mark>RRJ 25*</mark>)</td></tr>
+          <tr data-date="2027-04-16"><td>35</td><td>Fri. 4/16</td><td>Interfaith Dialogue Simulation Prep</td><td>&mdash;</td><td>&mdash;</td><td></td></tr>
+          <tr data-date="2027-04-19"><td>36</td><td>Mon. 4/19</td><td>Interfaith Dialogue Simulation Prep</td><td>&mdash;</td><td>&mdash;</td><td></td></tr>
+          <tr data-date="2027-04-21"><td>37</td><td>Wed. 4/21</td><td>Interfaith Dialogue Simulation (3 groups)</td><td>&mdash;</td><td><mark>RRJ 26*</mark> and <mark>RRJ 27*</mark></td><td></td></tr>
+          <tr data-date="2027-04-23"><td>38</td><td>Fri. 4/23</td><td>Interfaith Dialogue Simulation (3 groups)</td><td>Prepare to submit RRJ for the final round of grading by starring your strongest entry. You may select any of the previously ungraded RRJs, including those from the previous grading periods. These will be graded along with RRJ 25&ndash;27 using the <a href="#rrj-rubric">rubric</a>.</td><td>&mdash;</td><td></td></tr>
+          <tr data-date="2027-04-26"><td>39</td><td>Mon. 4/26</td><td>Semester Wrap-up</td><td>Complete end-of-semester course evaluations (link posted on Moodle).</td><td>&mdash;</td><td>Last day of classes for term is Tue. 4/27</td></tr>
+          <tr data-date="2027-04-29"><td>&mdash;</td><td>Thu. 4/29</td><td>Final exams begin</td><td><mark>This class has no final exam. We will not be meeting during the scheduled final exam period.</mark></td><td>&mdash;</td><td>&mdash;</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ============================= TAB 6: PROJECTS ============================= -->
+  <section id="panel-projects" class="tab-panel" role="tabpanel" aria-labelledby="tab-projects" tabindex="0" hidden>
+    <h2>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.5 5.5l2 2M16.5 16.5l2 2M18.5 5.5l-2 2M7.5 16.5l-2 2"/></svg>
+      Projects
+    </h2>
+    <p class="lede">Full assignment details for the two major projects of the semester: the Religious Pilgrimage Group Project and the Interfaith Dialogue Simulation.</p>
+
+    <h3 id="pilgrimage">Religious Pilgrimage Group Project Details</h3>
+    <p><strong>Objective:</strong> We will imagine and design an on-the-ground religious travel experience, gaining practical planning experience and learning about sacred sites in the religious traditions we are studying. In groups of four, you will create a narrative about a set of four religiously significant sites in either Buddhism, Islam, or an indigenous religious tradition.</p>
+    <p><strong>Overview:</strong> In a Powerpoint presentation, you will imagine and design an original pilgrimage using real religious sites. Your target audience is believers/practitioners of the relevant religious tradition. It cannot be an established pilgrimage such as the sites that are part of the Hajj pilgrimage, but you may include up to one site that is also part of the Hajj pilgrimage or other pre-existing pilgrimages. Each group member will be responsible for researching and presenting on one of the four sites.</p>
+
+    <p><strong>Format (12&ndash;15 minute Powerpoint presentation):</strong></p>
+    <ol>
+      <li>Each student will present 2&ndash;3 minutes on their individual site. Each student will research and identify at least 2 academic sources and 2 popular media sources which will need to be cited using Chicago style annotation in a slide at the end titled &ldquo;Bibliography.&rdquo; Put your name in parentheses after each citation.
+        <p>Guiding questions for individual sites (you do not need to address all of these questions, but should address at least a few questions in each category):</p>
+        <ul>
+          <li><strong>Physical description of the site.</strong> What type of area is the site located in (remote mountainous region, bustling urban center, etc)? What type of site is it (building, natural feature, large compound, etc)? What are the notable features or artifacts? What types of sensory details (sights, sounds, smells, touch, taste) are present?</li>
+          <li><strong>Historical Background.</strong> How did this site come to be? Who are some of the major historical figures associated with this site? Has it always been associated with one religious tradition, or multiple religious traditions? What is the relationship between this site and its broader surroundings (ex. the town it&rsquo;s located in)? Who (historically and currently) owns and/or administers this site? What types of visitors come to this site? Are there any current issues or controversies surrounding the ownership of, or access to this site (see Bielo&rsquo;s &ldquo;contestation&rdquo; and &ldquo;intersecting journeys&rdquo; section for examples of this at other sites)?</li>
+          <li><strong>Beliefs and practices related to the site.</strong> How do religious visitors interact with the site? How often do they visit? Is there an ideal time of year to visit? What is the relationship between the site and the religious tradition(s) it is associated with? What are the primary deities/foci of worship associated with this site? Are there special spiritual benefits believed to be associated with visiting this site?</li>
+        </ul>
+      </li>
+      <li>The presentation will also include a 3&ndash;4 minute group narrative about the pilgrimage as a whole.
+        <p>Guiding questions for pilgrimage narrative (must address all of these questions): What are one or more significant thread(s) that connect these sites? How do these sites fit together? What common practices, beliefs, histories, cultures, significance, and challenges do they share? What can travelers expect to gain and experience from visiting these sites as part of a single pilgrimage?</p>
+      </li>
+      <li>Your slides must also include:
+        <ul>
+          <li>A map that includes all sites clearly labeled.</li>
+          <li>A plan for transportation between sites including the recommended order of visiting sites.</li>
+          <li>A budget for the trip including all aspects of the trip (transportation, accommodation, food, and other applicable costs).</li>
+          <li>An itinerary of the trip including how many days spend at each site and travel time from/to Greenville and between sites.</li>
+          <li>A guide to proper religious observance/practice at the site, including dress codes if applicable.</li>
+          <li>Any additional local customs and manners to observe.</li>
+          <li>Recommended foods to try related to the culture(s) linked to your sites.</li>
+        </ul>
+      </li>
+    </ol>
+
+    <h4 id="pilgrimage-rubric">Grading Rubric (this activity is worth 15% of your overall course grade)</h4>
+    <ul>
+      <li><strong>Individual site, slides and presentation (7.5%)</strong> &mdash; Demonstrates strong research preparation and effectively addresses several of the guiding questions. Clearly organized slides that are presented well. Stayed within the recommended time limits, without going more than 1-minute over or 30-seconds under. (Practice practice practice!)</li>
+      <li><strong>Group narrative slides and presentation (5%)</strong> &mdash; Demonstrates strong research preparation and effectively addresses all of the guiding questions and all items from the checklist above. Clearly organized slides that are presented well. Stayed within the recommended time limits, without going more than 1-minute over or 30-seconds under.</li>
+      <li><strong>Peer Evaluation (2.5%)</strong></li>
+    </ul>
+    <p><strong>A note about group work:</strong> Effectively working in groups is one of the most essential skills you will need to be successful in the world, regardless of your chosen profession or path. All group work poses challenges and rewards. How you decide to divide up the shared aspects of this project between members is up to your group. Regular communication with your group is key. Group members will evaluate each other by filling out a peer evaluation form and any egregious labor gap identified by these forms may affect the project grade of the non/low-contributing group member(s).</p>
+
+    <h3 id="interfaith">Interfaith Dialogue Simulation Assignment Details</h3>
+    <p><strong>Objective:</strong> To engage in an in-class insightful and appreciative dialogue simulating representatives from different faith traditions on various topics. To (temporarily) inhabit other worldviews and to practice developing and asking illuminating questions about people&rsquo;s faith.</p>
+    <p><strong>Format:</strong> These dialogues will take place in class across two sessions (see the <a href="#schedule">Weekly Schedule</a>). You must attend both of these days, even the day you are not scheduled to do your dialogue.</p>
+    <p>Each group will consist of three pairs of students, each student will represent one of the following faith traditions:</p>
+    <ol>
+      <li>Islam</li>
+      <li>Buddhism</li>
+      <li>Choose one Indigenous Religious Tradition (Shinto or a specific Native American tribe/tradition)</li>
+    </ol>
+    <p>Each group will be assigned one topic for discussion (see the topics list below).</p>
+
+    <p><strong>Flow (15 minutes per group):</strong></p>
+    <ol>
+      <li><strong>Opening Statements (6 minutes total):</strong> One student from each pair presents a 2-minute opening statement on the topic from their assigned faith perspective.</li>
+      <li><strong>Dialogue (9 minutes total):</strong> Students who did not deliver the opening statements will take turns asking and answering questions related to the topic and their faith traditions.</li>
+      <li>You will have a take-home reflective writing assignment (RRJ #26 or #27) attached to this activity in which you will reflect on the experience of participating in the dialogue and your experience observing the other groups&rsquo; dialogues.</li>
+    </ol>
+
+    <p><strong>Preparation:</strong></p>
+    <ul>
+      <li>Research your assigned faith tradition&rsquo;s perspective on the given topic using reliable academic sources (we&rsquo;ll talk more about this in class).</li>
+      <li>Each pair prepares a concise, informative opening statement.</li>
+      <li>Each pair develops 2 thoughtful questions for the other faith representatives&mdash;this will require a bit more research into their traditions&rsquo; beliefs.</li>
+      <li>Each student may use a notecard for reference during the dialogue but should NOT exclusively read directly from the card during the dialogue.</li>
+    </ul>
+
+    <h4 id="interfaith-rubric">Grading Rubric (this activity is worth 10% of your overall course grade)</h4>
+    <p>I am looking for demonstrated deep engagement with the assigned topic and tradition through:</p>
+    <ul>
+      <li>Quality and clarity of opening statement / Relevance and insight of questions asked and thoughtfulness and clarity of responses (5%)</li>
+      <li>Natural/responsive delivery style (3%)</li>
+      <li>Respectful engagement in dialogue (2%)</li>
+    </ul>
+    <p><strong>Important Notes:</strong></p>
+    <ul>
+      <li>This is not a debate to prove one faith superior to others.</li>
+      <li>Focus on understanding and respectfully representing your assigned faith tradition.</li>
+      <li>Engage in dialogue to deepen mutual understanding.</li>
+    </ul>
+
+    <h4>Interfaith Dialogue Topics</h4>
+    <ol>
+      <li><strong>Concept of the Divine:</strong> How does each tradition understand the nature of the divine or ultimate reality? How do these views shape the way believers relate to the divine?</li>
+      <li><strong>Human Nature and Purpose:</strong> What does each tradition teach about the nature and purpose of human life? Are humans inherently good, evil, or a mix of both? What is the ultimate goal of existence according to each worldview?</li>
+      <li><strong>Suffering and Liberation:</strong> How does each tradition explain the existence of suffering in the world? What spiritual practices or paths are prescribed to overcome suffering and achieve liberation or salvation?</li>
+      <li><strong>Ethics and Morality:</strong> What are the key ethical principles and moral teachings of each tradition? How do they guide believers in discerning right from wrong and living a good life?</li>
+      <li><strong>Rituals and Practices:</strong> What role do rituals, ceremonies, and spiritual practices play in each tradition? How do they help believers connect with the divine, mark important life transitions, or cultivate virtues? Are there any rituals or practices that might be misunderstood by outsiders?</li>
+      <li><strong>Gender:</strong> How does each tradition conceptualize gender? According to each tradition, where does gender come from? Are there different roles and goals for each gender? Are there understandings of gender beyond the female-male binary in these traditions?</li>
+    </ol>
+  </section>
+
+  <!-- ============================= TAB 7: RUBRICS ============================= -->
+  <section id="panel-rubrics" class="tab-panel" role="tabpanel" aria-labelledby="tab-rubrics" tabindex="0" hidden>
+    <h2>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg>
+      Engagement &amp; RRJ Rubrics
+    </h2>
+    <p class="lede">General rubrics that apply across the semester. The Pilgrimage Project and Interfaith Dialogue Simulation have their own rubrics on the <a href="#projects">Projects tab</a>.</p>
+
+    <h3>Engagement Rubric</h3>
+    <p>Each class, your engagement will be assessed using the following scale:</p>
+
+    <div class="policy-block">
+      <h3>A-level</h3>
+      <ul>
+        <li>Prepared to ask and answer questions, in writing or orally, based on assigned readings;</li>
+        <li>Prepared with any required assignments;</li>
+        <li>Focused on classroom discussions and activities (i.e., not using technology unless it aids in classroom discussion or activities, not conducting side conversations, not engaging in behaviors that disrupt the focus of others);</li>
+        <li>Fully engaged in all in-class activities;</li>
+        <li>Fully attentive when others are speaking; and</li>
+        <li>Fully attentive to your own contributions, which includes&hellip;
+          <ul>
+            <li>giving others the space and time to contribute;</li>
+            <li>understanding that others come to our classroom with different experiences than your own; and</li>
+            <li>being open to learning, including learning from your own mistakes.</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div class="policy-block accent-maroon">
+      <h3>B-level</h3>
+      <ul>
+        <li>Mostly prepared to ask and answer questions, in writing or orally, based on assigned readings;</li>
+        <li>Prepared with any required assignments;</li>
+        <li>Mostly focused on classroom discussions and activities (i.e., not using technology unless it aids in classroom discussion or activities, not conducting side conversations, not engaging in behaviors that disrupt the focus of others);</li>
+        <li>Mostly engaged in all in-class activities;</li>
+        <li>Mostly attentive when others are speaking; and</li>
+        <li>Mostly attentive to your own contributions, which includes&hellip;
+          <ul>
+            <li>giving others the space and time to contribute;</li>
+            <li>understanding that others come to our classroom with different experiences than your own; and</li>
+            <li>being open to learning, including learning from your own mistakes.</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div class="policy-block">
+      <h3>C&ndash;D level</h3>
+      <ul>
+        <li>Arrived more than 5 minutes late and/or left before the end of class;</li>
+        <li>Not prepared to ask and answer questions, in writing or orally, based on assigned readings;</li>
+        <li>Not prepared with some or any required assignments;</li>
+        <li>Not focused on classroom discussions and activities (i.e., using technology in ways other than for use in classroom discussion or activities, conducting side conversations, engaging in behaviors that disrupt the focus of others);</li>
+        <li>Not engaged in all in-class activities;</li>
+        <li>Not attentive when others are speaking; OR</li>
+        <li>Not attentive to your own contributions, which includes&hellip;
+          <ul>
+            <li>Not giving others the space and time to contribute;</li>
+            <li>Not understanding that others come to our classroom with different experiences than your own; and</li>
+            <li>Not being open to learning, including learning from your own mistakes.</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <h3 id="rrj-rubric">Reading and Reflection Journal (RRJ) Rubric</h3>
+    <div class="table-scroll">
+      <table>
+        <caption>RRJ scoring criteria, out of 10 points total</caption>
+        <thead>
+          <tr><th scope="col">Element</th><th scope="col">Aspects</th><th scope="col" class="num">Points</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1. Comprehension</td><td>Demonstrates clear understanding of the assigned readings; accurately represents key concepts and ideas</td><td class="num">0&ndash;2</td></tr>
+          <tr><td>2. Analysis</td><td>Goes beyond summary to provide insightful analysis; applies relevant analytical frameworks when appropriate</td><td class="num">0&ndash;2</td></tr>
+          <tr><td>3. Depth of Reflection</td><td>Engages in meaningful personal reflection; connects ideas to own experiences or perspectives</td><td class="num">0&ndash;1</td></tr>
+          <tr><td>4. Creativity</td><td>Responds imaginatively to creative prompts; demonstrates original thinking</td><td class="num">0&ndash;1</td></tr>
+          <tr><td>5. Critical Thinking</td><td>Evaluates ideas critically; considers multiple perspectives</td><td class="num">0&ndash;1</td></tr>
+          <tr><td>6. Connection-Making</td><td>Links concepts across different readings or topics; identifies broader implications or applications</td><td class="num">0&ndash;1</td></tr>
+          <tr><td>7. Intellectual Curiosity</td><td>Raises thought-provoking questions; explores ideas beyond the immediate scope of the prompt</td><td class="num">0&ndash;1</td></tr>
+          <tr><td>8. Evidence of Preparation</td><td>References specific details from assigned readings; shows thorough engagement with course materials</td><td class="num">0&ndash;1</td></tr>
+          <tr><td><strong>Total</strong></td><td></td><td class="num"><strong>/10</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>REL 110: Religions of the World &middot; Questions? Email <a href="mailto:victoria.montrose@furman.edu">victoria.montrose@furman.edu</a></p>
+  <p>Last updated: December 2026</p>
+</footer>
+
+<script src="js/tabs.js"></script>
+<script src="js/whats-next.js"></script>
+</body>
+</html>
