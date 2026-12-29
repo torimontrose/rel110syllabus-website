@@ -48,5 +48,5 @@ rows = [
   dict(num="38", date="Wed. 4/21", topic="Nationalism &amp; Pluralism Discussion &amp; Synthesis (2 of 2)", preclass="No new reading. <strong>Second half of class: Quiz #4 review</strong> &mdash; bring your questions about the unit. After class, prepare your 3x5&rdquo; handwritten note card for the quiz.", rrj="<mark>RRJ 35</mark>", notes=""),
   dict(num="39", date="Fri. 4/23", topic="Quiz #4 (Nationalism and Pluralism)", preclass="&mdash;", rrj="&mdash;", notes=""),
   dict(num="40", date="Mon. 4/26", topic="Final Exam Review &amp; Semester Wrap-up", preclass="Review all four units; bring your questions for a cumulative review discussion. Complete end-of-semester course evaluations (link posted on Moodle).", rrj="&mdash;", notes="Last day of classes for term is Tue. 4/27"),
-  dict(num="&mdash;", date="Thu. 4/29", topic="Final Exam", preclass="<mark>12:00&ndash;1:30 PM, location TBD</mark>", rrj="&mdash;", notes="&mdash;"),
+  dict(num="&mdash;", date="Thu. 4/29", topic="Final Exam", preclass="<mark>12:00&ndash;1:30 PM, Furman Hall 207</mark>", rrj="&mdash;", notes="&mdash;"),
 ]

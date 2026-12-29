@@ -21,12 +21,6 @@ syllabus website/
 
 Search `index.html` for `<mark>` to find these:
 
-- **Room** (`Course Information & Contact` tab, and the schedule's "Last
-  day of classes" note) — you said you'd look this up and send it over.
-- **The open/flex day on Mon. 4/26** (last row before finals in the
-  Weekly Schedule) — Spring 2027's calendar gives this course one more
-  MWF session than the Fall 2024 original had slots for 39 sessions. It's
-  left open for you to decide how to use (extra review, a buffer day, etc).
 - **The Spring Recess estimate (Fri. 3/26–Mon. 3/29)** — based on
   Furman's historical Good Friday/Easter Monday closure pattern, not yet
   confirmed against an official Spring 2027 calendar. Double-check this

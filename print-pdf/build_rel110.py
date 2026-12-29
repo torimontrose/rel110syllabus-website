@@ -88,7 +88,7 @@ pages.append(f"""
         <div class="label" style="font-size:15px;">Course<br>Info</div>
         <div class="rule"></div>
         <div class="body prose">
-          <p><strong>Meets:</strong> Mon / Wed / Fri, 1:30&ndash;2:20 PM &middot; <mark>Room TBD</mark></p>
+          <p><strong>Meets:</strong> Mon / Wed / Fri, 1:30&ndash;2:20 PM &middot; Furman Hall 207</p>
           <p><strong>Instructor:</strong> Dr. Tori Montrose<br>victoria.montrose@furman.edu</p>
           <p><strong>Office:</strong> Furman Hall 206J &middot; Office hours Tue/Thu 1:00&ndash;2:00 PM, or <a href="https://outlook.office.com/book/DrToriMontrosesBookingPage@bookings.furman.edu/">by appointment</a></p>
         </div>
@@ -153,7 +153,7 @@ quizzes = item("Quizzes &mdash; 40%",
   '<p>There will be 4 quizzes in this class (each quiz is worth 10%), each covering one unit of material: Buddhism, Islam, Indigenous Religions, and Nationalism and Pluralism. See the <a href="#schedule">syllabus schedule</a> for dates. Each quiz will be a combination of multiple choice, short answer, and textual/image analysis covering that unit&rsquo;s material. Since we will be learning a lot of new terms in multiple global languages, a single 3x5-inch handwritten note card may be used during each quiz.</p>')
 
 final_exam = item("Final Exam &mdash; 15%",
-  '<p>The final exam will be held on <mark>Thursday, April 29, 12:00&ndash;1:30 PM</mark> (location to be confirmed). It will be cumulative across all four units, with a greater emphasis on material covered since the last quiz. A single 3x5-inch handwritten note card may be used during the exam. The exam will be a combination of multiple choice, short answer, and textual/image analysis.</p>')
+  '<p>The final exam will be held on <mark>Thursday, April 29, 12:00&ndash;1:30 PM, Furman Hall 207</mark>. It will be cumulative across all four units, with a greater emphasis on material covered since the last quiz. A single 3x5-inch handwritten note card may be used during the exam. The exam will be a combination of multiple choice, short answer, and textual/image analysis.</p>')
 
 pages.append(f"""
 <div class="page">
