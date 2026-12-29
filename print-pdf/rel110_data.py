@@ -46,7 +46,7 @@ rows = [
   dict(num="36", date="Fri. 4/16", topic="Nationalism &amp; Pluralism Discussion &amp; Synthesis (3 of 4)", preclass="Readings TBD &mdash; come prepared to discuss and synthesize the unit&rsquo;s readings and themes so far.", rrj="<mark>RRJ 32</mark>", notes=""),
   dict(num="37", date="Mon. 4/19", topic="Nationalism &amp; Pluralism Discussion &amp; Synthesis (4 of 4)", preclass="Readings TBD. <strong>Second half of class: Quiz #4 review</strong> &mdash; bring your questions about the unit. After class, prepare your 3x5&rdquo; handwritten note card for the quiz.", rrj="<mark>RRJ 33</mark>", notes=""),
   dict(num="38", date="Wed. 4/21", topic="Quiz #4 (Nationalism and Pluralism)", preclass="&mdash;", rrj="&mdash;", notes=""),
-  dict(num="39", date="Fri. 4/23", topic="Final Exam Review", preclass="Cumulative review discussion across all four units; bring your questions.", rrj="&mdash;", notes=""),
-  dict(num="40", date="Mon. 4/26", topic="Buffer Day", preclass="No assigned readings or activities &mdash; flexible day. Complete end-of-semester course evaluations (link posted on Moodle).", rrj="&mdash;", notes="Last day of classes for term is Tue. 4/27"),
+  dict(num="39", date="Fri. 4/23", topic="Buffer Day", preclass="TBD", rrj="&mdash;", notes=""),
+  dict(num="40", date="Mon. 4/26", topic="Final Exam Review", preclass="Cumulative review discussion across all four units; bring your questions. Complete end-of-semester course evaluations (link posted on Moodle).", rrj="&mdash;", notes="Last day of classes for term is Tue. 4/27"),
   dict(num="&mdash;", date="Thu. 4/29", topic="Final Exam", preclass="<mark>12:00&ndash;1:30 PM, Furman Hall 207</mark>", rrj="&mdash;", notes="&mdash;"),
 ]
